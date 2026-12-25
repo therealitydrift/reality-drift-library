@@ -84,4 +84,4 @@ GitHub: https://github.com/therealitydrift/reality-drift-library
 
 ## License
 
-This repository is distributed under the Creative Commons CC BY-NC-SA 4.0 license. The framework and its supporting materials are available for others to explore, adapt, and build upon under these terms.
+This repository is distributed under the Creative Commons Attribution 4.0 International (CC BY 4.0) license. The framework and its supporting materials are available for others to explore, adapt, redistribute, and build upon, including for commercial purposes, with appropriate attribution to A. Jacobs.
